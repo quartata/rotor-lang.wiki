@@ -1,0 +1,1 @@
+Rotor is a language that is based around the fundamental idea of "wheels". Wheels are command sets that can be switched between e.g. if > was next wheel and there were 2 wheels: No. 1 that has command `n` that prints "Hello, " and No. 2 that has command `n` that prints "world!", then the program `n>m` would print "Hello, world!".
