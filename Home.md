@@ -1,3 +1,5 @@
-Rotor is a language that is based around the fundamental idea of "wheels". Wheels are command sets that can be switched between e.g. if > was the command to switch to the next wheel and there were 2 wheels: No. 1 that has command `n` that prints "Hello, " and No. 2 that has command `n` that prints "world!", then the program `n>n` would print "Hello, world!".
+Rotor is a stack-based golfing language inspired by CJam/GolfScript, Gibberish and Enema. Unlike most golfing languages that try to cram as many useful instructions as they can into one-byte instructions and the rest as two-bytes, Rotor uses a system of multiple instruction sets (called wheels) that can be switched between. For example, N does natural logarithm in the math wheel while in the string wheel it pushes a newline onto the stack.
+
+Rotor is very much WIP - currently there is only one wheel (the math wheel). More to come later.
 
 Rotor is similar to a [turning tarpit](http://esolangs.org/wiki/Turning_tarpit).
